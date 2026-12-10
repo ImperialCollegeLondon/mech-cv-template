@@ -1,4 +1,5 @@
 # Builds your CV (PDF + website) every time you commit a change.
+# The build itself lives in ImperialCollegeLondon/mech-cv-builder, so improvements reach you automatically.
 # Students: you do not need to edit this file.
 name: Build CV
 
@@ -16,36 +17,6 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
-env:
-  PANDOC_VERSION: "3.14"
-  TYPST_VERSION: "0.15.1"
-
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Install pandoc and typst
-        run: |
-          curl -sSL -o /tmp/pandoc.deb "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-1-amd64.deb"
-          sudo dpkg -i /tmp/pandoc.deb
-          curl -sSL "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz" | tar -xJ -C /tmp
-          sudo mv /tmp/typst-x86_64-unknown-linux-musl/typst /usr/local/bin/
-
-      - name: Build PDF and website
-        run: bash .build/build.sh
-
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
+  cv:
+    uses: ImperialCollegeLondon/mech-cv-builder/.github/workflows/build-cv.yml@main

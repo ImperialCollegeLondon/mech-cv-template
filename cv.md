@@ -1,3 +1,5 @@
+<!-- theme: classic -->
+
 # Alex Example
 
 London · alex.example@imperial.ac.uk · +44 7700 900000 · [linkedin.com/in/alex-example](https://www.linkedin.com/in/alex-example)
@@ -11,6 +13,8 @@ London · alex.example@imperial.ac.uk · +44 7700 900000 · [linkedin.com/in/ale
   - "- " at the start of a line = a bullet point.
   - **bold**, *italic*, [link text](https://example.com)
   - Notes like this one (between the arrow brackets) never appear on your CV.
+  - Change the design with the very first line: classic, modern or minimal.
+    See them all at https://imperialcollegelondon.github.io/mech-cv-builder/themes.html
   When you are done, click the green "Commit changes" button. Your PDF and website update in about a minute.
 -->
 
@@ -51,6 +55,7 @@ Second-year MEng Mechanical Engineering student at Imperial College London, inte
 
 - Led a team of five to design, build and test a small wind turbine
 - Responsible for the blade design and CFD analysis
+- More on my website: [wind turbine project](wind-turbine.md)
 
 ## Skills
 

@@ -1,6 +1,8 @@
 # My CV
 
-This repository makes your CV as a **PDF** and a **website**. You only ever edit one file: **`cv.md`**.
+This repository makes your CV as a **PDF** and a **website**. Your CV is in one file: **`cv.md`**.
+
+📘 **Full student guide:** https://imperialcollegelondon.github.io/mech-cv-builder/guide.html
 
 ## Update your CV
 
@@ -11,18 +13,24 @@ This repository makes your CV as a **PDF** and a **website**. You only ever edit
 
 About a minute later your website and PDF are updated. ✅
 
-## See your website and download your PDF
+## Your website, PDF and feedback
 
-- Your website link is under **About** (top right of this page) or under **Deployments → github-pages**.
-- On your website, click **Download PDF**.
+- **Website:** the link under **About** (top right of this page). Click **Download PDF** there.
+- **Feedback:** click the ✅ or ❌ next to your latest commit, then **Details**, and look for **CV feedback**.
 - Your website is **private** at first: only you and the module staff can see it.
+
+## Make it yours
+
+- **Design:** change the first line of `cv.md`, e.g. `<!-- theme: modern -->`. [See the themes](https://imperialcollegelondon.github.io/mech-cv-builder/themes.html).
+- **More pages:** every `.md` file you add becomes a page on your website. `wind-turbine.md` is an example: change it or delete it.
+- **Pictures:** upload them to the `images` folder.
 
 ## Something went wrong?
 
-- An orange dot 🟠 next to your commit means the build is running. A green tick ✅ means it is done.
-- A red cross ❌ means the build failed. Usually there is a typo in `cv.md`. Undo your last change, or ask in class.
-- Only edit `cv.md` and the `images` folder. Leave the other files alone.
+A red ❌ means the build failed. Usually it's your last change to `cv.md`: look at it again or undo it. If you're stuck, ask in class.
+
+Please don't edit `.github` or `.cv`: they make the build work.
 
 ## Make your website public (when you're ready)
 
-**Settings → Pages → Visibility → Public.** Your files stay private. Only the website becomes public, so you can put its link on LinkedIn or in applications.
+**Settings → Pages → Visibility → Public.** Your files stay private. Only the website becomes public.
