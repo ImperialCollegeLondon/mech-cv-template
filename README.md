@@ -24,6 +24,7 @@ About a minute later your website and PDF are updated. ✅
 - **Design:** change the first line of `cv.md`, e.g. `<!-- theme: modern -->`. [See the themes](https://imperialcollegelondon.github.io/mech-cv-builder/themes.html).
 - **More pages:** every `.md` file you add becomes a page on your website. `wind-turbine.md` is an example: change it or delete it.
 - **Pictures:** upload them to the `images` folder.
+- **Applying for a job?** Make a tailored CV for it in the `applications` folder (private). See [applications/README.md](applications/README.md).
 
 ## Something went wrong?
 

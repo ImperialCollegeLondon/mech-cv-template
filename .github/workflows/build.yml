@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # lets the build save your tailored CV PDFs in the applications folder
   pages: write
   id-token: write
 
